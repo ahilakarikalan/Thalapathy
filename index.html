@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thalapathy vijay</title>
+  <link rel="icon" type="image/svg+xml" href="https://cdn.jsdelivr.net/npm/@twemoji/svg@15.0.0/1f5a4.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Falling Snow & Sparkles Layer -->
+  <div id="snow-layer" aria-hidden="true"></div>
+  <div id="sparkle-layer" aria-hidden="true"></div>
+
+  <main class="page-wrapper">
+    <!-- Decorative Header Badge -->
+    <header class="hero-header">
+      <div class="pill-badge">✨ Season’s Greetings • 2026 – 2027 ✨</div>
+      <h1 class="main-title">
+        Merry Christmas <span class="year-accent">2026</span>
+        <br />
+        <span class="ampersand">&amp;</span> Happy New Year <span class="year-accent">2027</span>
+      </h1>
+      <p class="dedication-subtitle">
+        Made with love for Thalapathy Vijay, Hon’ble Chief Minister of Tamil Nadu ❤️
+      </p>
+      <a href="#tree-section" class="scroll-cue" aria-label="Scroll down to view the full Christmas tree">
+        Scroll down to see the full tree ↓
+      </a>
+    </header>
+
+    <!-- Interactive Christmas Tree Stage -->
+    <section id="tree-section" class="tree-stage" aria-label="Interactive Christmas Tree">
+      <div class="tree-row">
+        <!-- Hearts Spawn Container -->
+        <div id="hearts-layer" class="hearts-layer" aria-hidden="true"></div>
+
+        <!-- BIG Tall, Fluffy Interactive SVG Christmas Tree -->
+        <button id="cute-tree" class="tree-button" type="button" aria-label="Cute fluffy Christmas tree">
+          <svg viewBox="0 0 380 510" class="tree-svg" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="tierGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#2f7a53" />
+                <stop offset="100%" stop-color="#14452e" />
+              </linearGradient>
+              <linearGradient id="tierGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#266946" />
+                <stop offset="100%" stop-color="#0f3824" />
+              </linearGradient>
+              <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fff4b8" />
+                <stop offset="50%" stop-color="#f7c948" />
+                <stop offset="100%" stop-color="#d99b18" />
+              </linearGradient>
+              <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#5e3a24" />
+                <stop offset="50%" stop-color="#7c4f33" />
+                <stop offset="100%" stop-color="#4e2e1b" />
+              </linearGradient>
+              <linearGradient id="mittenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffe5ec" />
+                <stop offset="100%" stop-color="#ff8fab" />
+              </linearGradient>
+              <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffe785" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#ffe785" stop-opacity="0" />
+              </radialGradient>
+              <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="3.5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Tree Shadow -->
+            <ellipse cx="190" cy="482" rx="118" ry="16" fill="rgba(10, 28, 19, 0.35)" />
+
+            <!-- Trunk -->
+            <rect x="163" y="420" width="54" height="62" rx="12" fill="url(#trunkGrad)" />
+
+            <!-- Tier 4 (Bottom Fluffy Layer) -->
+            <path d="M190 245
+                     C126 308, 52 370, 44 404
+                     C40 422, 66 430, 88 420
+                     C104 436, 136 440, 156 428
+                     C176 444, 204 444, 224 428
+                     C244 440, 276 436, 292 420
+                     C314 430, 340 422, 336 404
+                     C328 370, 254 308, 190 245 Z"
+                  fill="url(#tierGrad2)" stroke="#1b5437" stroke-width="2" />
+
+            <!-- Tier 3 -->
+            <path d="M190 172
+                     C138 230, 76 288, 70 320
+                     C66 338, 92 346, 114 336
+                     C134 350, 164 350, 190 338
+                     C216 350, 246 350, 266 336
+                     C288 346, 314 338, 310 320
+                     C304 288, 242 230, 190 172 Z"
+                  fill="url(#tierGrad1)" stroke="#236442" stroke-width="2" />
+
+            <!-- Tier 2 -->
+            <path d="M190 110
+                     C148 158, 100 206, 94 236
+                     C90 252, 118 258, 136 248
+                     C154 260, 174 260, 190 250
+                     C206 260, 226 260, 244 248
+                     C262 258, 290 252, 286 236
+                     C280 206, 232 158, 190 110 Z"
+                  fill="url(#tierGrad2)" stroke="#2b734e" stroke-width="2" />
+
+            <!-- Tier 1 (Top Fluffy Layer) -->
+            <path d="M190 50
+                     C160 92, 126 134, 124 156
+                     C122 172, 146 178, 160 168
+                     C174 178, 206 178, 220 168
+                     C234 178, 258 172, 256 156
+                     C254 134, 220 92, 190 50 Z"
+                  fill="url(#tierGrad1)" stroke="#35865c" stroke-width="2" />
+
+            <!-- Soft Cream Garland Ribbons -->
+            <path d="M132 150 Q190 184 248 150" fill="none" stroke="#fff3da" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7" opacity="0.85" />
+            <path d="M104 232 Q190 276 276 232" fill="none" stroke="#ffd6e0" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 8" opacity="0.85" />
+            <path d="M78 318 Q190 374 302 318" fill="none" stroke="#ffe599" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 9" opacity="0.9" />
+            <path d="M58 402 Q190 454 322 402" fill="none" stroke="#ffd6e0" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10" opacity="0.85" />
+
+            <!-- Top Golden Star -->
+            <circle cx="190" cy="42" r="38" fill="url(#starGlow)" class="star-aura" />
+            <polygon class="tree-star" filter="url(#softGlow)"
+              points="190,10 200,31 223,33 205,48 210,70 190,58 170,70 175,48 157,33 180,31"
+              fill="url(#starGrad)" stroke="#fff8d6" stroke-width="1.5" stroke-linejoin="round" />
+
+            <!-- Glowing Fairy Lights -->
+            <g class="fairy-lights" filter="url(#softGlow)">
+              <circle class="light l1" cx="160" cy="132" r="5.5" fill="#ffe066" />
+              <circle class="light l2" cx="220" cy="132" r="5.5" fill="#ff9ebb" />
+              <circle class="light l3" cx="138" cy="212" r="6" fill="#ff9ebb" />
+              <circle class="light l4" cx="242" cy="212" r="6" fill="#ffe066" />
+              <circle class="light l5" cx="190" cy="192" r="5.5" fill="#fff5d6" />
+              <circle class="light l6" cx="110" cy="310" r="6.5" fill="#ffe066" />
+              <circle class="light l7" cx="270" cy="310" r="6.5" fill="#a8e6cf" />
+              <circle class="light l8" cx="152" cy="332" r="6" fill="#ff9ebb" />
+              <circle class="light l9" cx="228" cy="332" r="6" fill="#fff5d6" />
+              <circle class="light l10" cx="86" cy="394" r="6.5" fill="#ff9ebb" />
+              <circle class="light l11" cx="140" cy="410" r="6.5" fill="#ffe066" />
+              <circle class="light l12" cx="240" cy="410" r="6.5" fill="#ff9ebb" />
+              <circle class="light l13" cx="294" cy="394" r="6.5" fill="#ffe066" />
+            </g>
+
+            <!-- Colourful Bauble Ornaments -->
+            <g class="ornaments">
+              <circle cx="172" cy="154" r="7.5" fill="#ff85a2" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="208" cy="150" r="6.5" fill="#f7c948" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="122" cy="240" r="8.5" fill="#f7c948" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="258" cy="238" r="8.5" fill="#ff85a2" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="98" cy="336" r="9" fill="#e63946" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="282" cy="334" r="9" fill="#f7c948" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="118" cy="390" r="9.5" fill="#ff9ebb" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="190" cy="402" r="10" fill="#f7c948" stroke="#fff3da" stroke-width="1.2" />
+              <circle cx="262" cy="390" r="9.5" fill="#e63946" stroke="#fff3da" stroke-width="1.2" />
+            </g>
+
+            <!-- Cute Kawaii Face -->
+            <g class="tree-face">
+              <!-- Rosy Cheeks -->
+              <ellipse class="cheek left-cheek" cx="152" cy="276" rx="15" ry="9" fill="#ff8fa3" />
+              <ellipse class="cheek right-cheek" cx="228" cy="276" rx="15" ry="9" fill="#ff8fa3" />
+
+              <!-- Open Eyes (default & when not hovering) -->
+              <g class="eyes-normal">
+                <circle cx="166" cy="264" r="9" fill="#1d2b24" />
+                <circle cx="163" cy="261" r="3.2" fill="#ffffff" />
+                <circle cx="169" cy="266.5" r="1.5" fill="#ffffff" />
+
+                <circle cx="214" cy="264" r="9" fill="#1d2b24" />
+                <circle cx="211" cy="261" r="3.2" fill="#ffffff" />
+                <circle cx="217" cy="266.5" r="1.5" fill="#ffffff" />
+              </g>
+
+              <!-- Shy Closed Eyes (only on hover / shake) -->
+              <g class="eyes-shy">
+                <path d="M156 262 Q166 272 176 262" fill="none" stroke="#1d2b24" stroke-width="3.6" stroke-linecap="round" />
+                <path d="M204 262 Q214 272 224 262" fill="none" stroke="#1d2b24" stroke-width="3.6" stroke-linecap="round" />
+              </g>
+
+              <!-- Cute Smile -->
+              <path class="mouth-normal" d="M179 278 Q190 288 201 278" fill="none" stroke="#1d2b24" stroke-width="3.2" stroke-linecap="round" />
+              <ellipse class="mouth-oh" cx="190" cy="281" rx="6.5" ry="7.5" fill="#ff6b81" stroke="#1d2b24" stroke-width="2" />
+            </g>
+
+            <!-- Pretty Soft Branch-Hands with Fluffy Cuffs & Cute Mittens -->
+            <g class="tree-hands">
+              <!-- Left Hand -->
+              <g class="tree-hand hand-left">
+                <path d="M110 296 C112 272, 128 258, 150 258" fill="none" stroke="#1f5c3d" stroke-width="18" stroke-linecap="round" />
+                <path d="M110 296 C112 272, 128 258, 150 258" fill="none" stroke="#35865c" stroke-width="12" stroke-linecap="round" />
+                <rect x="139" y="248" width="12" height="22" rx="6" transform="rotate(-12 145 259)" fill="#fff8eb" stroke="#ffd6e0" stroke-width="1.5" />
+                <ellipse cx="163" cy="260" rx="14" ry="12" transform="rotate(-10 163 260)" fill="url(#mittenGrad)" stroke="#fff8eb" stroke-width="2" />
+                <ellipse cx="162" cy="249" rx="5.5" ry="4.2" transform="rotate(-24 162 249)" fill="url(#mittenGrad)" stroke="#fff8eb" stroke-width="1.6" />
+                <circle cx="158" cy="258" r="2.2" fill="#ffffff" opacity="0.85" />
+                <circle cx="167" cy="256" r="1.5" fill="#ffffff" opacity="0.7" />
+              </g>
+
+              <!-- Right Hand -->
+              <g class="tree-hand hand-right">
+                <path d="M270 296 C268 272, 252 258, 230 258" fill="none" stroke="#1f5c3d" stroke-width="18" stroke-linecap="round" />
+                <path d="M270 296 C268 272, 252 258, 230 258" fill="none" stroke="#35865c" stroke-width="12" stroke-linecap="round" />
+                <rect x="229" y="248" width="12" height="22" rx="6" transform="rotate(12 235 259)" fill="#fff8eb" stroke="#ffd6e0" stroke-width="1.5" />
+                <ellipse cx="217" cy="260" rx="14" ry="12" transform="rotate(10 217 260)" fill="url(#mittenGrad)" stroke="#fff8eb" stroke-width="2" />
+                <ellipse cx="218" cy="249" rx="5.5" ry="4.2" transform="rotate(24 218 249)" fill="url(#mittenGrad)" stroke="#fff8eb" stroke-width="1.6" />
+                <circle cx="222" cy="258" r="2.2" fill="#ffffff" opacity="0.85" />
+                <circle cx="213" cy="256" r="1.5" fill="#ffffff" opacity="0.7" />
+              </g>
+            </g>
+          </svg>
+        </button>
+
+        <!-- Side Speech Bubble (Hidden until hover/touch) -->
+        <div id="tree-bubble" class="speech-bubble side-bubble" role="status" aria-live="polite"></div>
+      </div>
+
+      <p class="interaction-hint">Hover or touch to see the magic! 🎄✨</p>
+    </section>
+
+    <!-- Heartfelt Wish Card -->
+    <section class="wish-card" aria-label="Holiday Wish Message">
+      <div class="card-corner top-left">✦</div>
+      <div class="card-corner top-right">✦</div>
+      <h2 class="wish-heading">♡ A Heartfelt Wish ♡</h2>
+      <p class="wish-text">
+        Dear <strong>Honourable Chief Minister of Tamil Nadu, My Beloved Thalapathy Vijay,</strong> ❤️
+      </p>
+      <p class="wish-text">
+        Wishing you a very Merry Christmas 2026 and a wonderful New Year 2027! 🎄✨
+      </p>
+      <p class="wish-text">
+        May this Christmas fill your heart with happiness, peace, and beautiful moments. May the coming year bring you good health, strength, and success as you continue your journey of serving the people of Tamil Nadu.
+      </p>
+      <p class="wish-text wish-dream">
+        I have one little dream close to my heart — to meet you in person at least once in my lifetime and tell you how much happiness and positivity you bring into my life. I truly hope that beautiful day comes someday. ❤️
+      </p>
+      <p class="wish-text">
+        Wishing you a Christmas filled with love and a New Year full of blessings.
+      </p>
+      <div class="card-divider"></div>
+      <footer class="signature-wrap">
+        <span class="signature-lead">With endless love and respect,</span>
+        <span class="signature">Your loving fan, Ahila ♡</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- BIG Walking Santa at the Bottom -->
+  <div class="santa-lane" aria-hidden="true">
+    <div class="snow-ground"></div>
+    <div class="santa-walker">
+      <svg class="santa-svg" viewBox="0 0 90 95" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="23" cy="54" rx="14" ry="18" fill="#8d5a34" stroke="#5e3a20" stroke-width="1.5" />
+        <path d="M18 37 Q23 31 28 37" fill="none" stroke="#f5c95e" stroke-width="2.5" stroke-linecap="round" />
+
+        <g class="santa-leg-back">
+          <rect x="44" y="68" width="9" height="16" rx="4" fill="#c92a2a" />
+          <ellipse cx="50" cy="85" rx="7" ry="4" fill="#2b2b2b" />
+        </g>
+
+        <g class="santa-leg-front">
+          <rect x="34" y="68" width="9" height="16" rx="4" fill="#e03131" />
+          <ellipse cx="40" cy="85" rx="7" ry="4" fill="#1d1d1d" />
+        </g>
+
+        <ellipse cx="45" cy="56" rx="18" ry="19" fill="#e03131" />
+        <rect x="27" y="57" width="36" height="6" rx="2" fill="#252525" />
+        <rect x="44" y="56" width="9" height="8" rx="1.5" fill="none" stroke="#f5c95e" stroke-width="2" />
+        <rect x="28" y="69" width="34" height="5.5" rx="3" fill="#fff8eb" />
+
+        <circle cx="46" cy="31" r="12" fill="#ffd8c2" />
+        <circle cx="51" cy="29" r="1.8" fill="#222" />
+        <circle cx="46" cy="29" r="1.8" fill="#222" />
+        <circle cx="54" cy="32" r="2.6" fill="#ff9ebb" />
+        <path d="M35 34 Q46 51 58 34 Q58 43 46 47 Q35 43 35 34 Z" fill="#fff8eb" />
+        <path d="M40 35 Q46 31 53 35" fill="none" stroke="#fff8eb" stroke-width="3.5" stroke-linecap="round" />
+
+        <path d="M32 25 Q45 4 60 24 Z" fill="#e03131" />
+        <path d="M36 16 Q25 14 23 23" fill="none" stroke="#e03131" stroke-width="7" stroke-linecap="round" />
+        <circle cx="22" cy="24" r="4.5" fill="#fff8eb" />
+        <rect x="31" y="21" width="29" height="6.5" rx="3.2" fill="#fff8eb" />
+
+        <g class="santa-arm">
+          <path d="M52 46 L65 39" stroke="#e03131" stroke-width="7" stroke-linecap="round" />
+          <circle cx="66" cy="38" r="4" fill="#fff8eb" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
